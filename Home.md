@@ -9,5 +9,8 @@ To detect that is there anyone outside the door.
 ### 2.Face Recognizing:
 To recognize who the people are. 
 
-### 3.Line Notify
-To send the photo to our line notify to alert us.
+### 3.Recording Video and Capturing Images:
+To record the video and capture the photos of the people who outside the door. Then we can save these images in case of emergencies
+
+### 4.Line Notify
+To send the videos and photos to our line notify to alert us.
